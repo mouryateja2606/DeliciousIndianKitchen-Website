@@ -3,6 +3,7 @@ import { Outfit, Great_Vibes } from "next/font/google"; // Import Great Vibes
 import "./globals.css";
 // import { SmoothScroller } from "@/components/layout/SmoothScroller";
 import { Navigation } from "@/components/layout/Navigation";
+import { OrderPromoPopup } from "@/components/features/OrderPromoPopup";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -46,6 +47,7 @@ export default function RootLayout({
         <LanguageProvider>
           {/* <SmoothScroller> */}
           <Navigation />
+          <OrderPromoPopup />
           {children}
           {/* </SmoothScroller> */}
         </LanguageProvider>

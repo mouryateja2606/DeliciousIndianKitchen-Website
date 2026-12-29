@@ -53,8 +53,9 @@ export function AboutSection() {
                             {/* CTA Button */}
                             <div className="pt-4">
                                 <a
-                                    href="https://delicious-indian-kitchen.sumupstore.com/produkte"
+                                    href="https://deliciousindiankitchen.online-karte.com/"
                                     target="_blank"
+                                    rel="noopener noreferrer"
                                     className="inline-flex items-center gap-3 bg-gold text-black px-8 py-3 rounded-full font-bold uppercase tracking-wider hover:bg-white transition-colors shadow-lg shadow-gold/20"
                                 >
                                     {sections.about.cta_button}

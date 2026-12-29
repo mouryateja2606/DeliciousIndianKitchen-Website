@@ -27,7 +27,7 @@ const CAROUSEL_IMAGES: { src: string; alt: string; price: string; label: string;
 export function Hero() {
     const [currentIndex, setCurrentIndex] = useState(0);
     const { language } = useLanguage();
-    const { hero, items } = translations[language];
+    const { hero, items, nav } = translations[language];
 
     useEffect(() => {
         const timer = setInterval(() => {
@@ -81,6 +81,22 @@ export function Hero() {
                         <p className="text-gray-200 max-w-xs md:max-w-md text-sm md:text-base font-light tracking-wide leading-relaxed pt-2 md:pt-4 drop-shadow-md">
                             {hero.description}
                         </p>
+
+                        <div className="pt-4 md:pt-6">
+                            <a
+                                href="https://deliciousindiankitchen.online-karte.com/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center gap-3 px-8 py-3.5 rounded-full bg-gradient-to-r from-gold via-yellow-400 to-gold text-black font-bold text-sm md:text-base uppercase tracking-wider shadow-lg shadow-gold/20 hover:scale-105 hover:shadow-gold/40 transition-all duration-300"
+                            >
+                                {nav.order_online}
+                            </a>
+                            <p className="mt-3 text-xs md:text-sm text-gold/90 font-medium tracking-wide">
+                                {language === 'de'
+                                    ? '€10 Rabatt auf Ihre nächsten 3 Bestellungen mit dem Code: DELIC'
+                                    : 'Get €10 off your next 3 orders with the code: DELIC'}
+                            </p>
+                        </div>
                     </motion.div>
                 </div>
 

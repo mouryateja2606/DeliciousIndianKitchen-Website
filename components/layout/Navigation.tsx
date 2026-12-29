@@ -67,8 +67,9 @@ export function Navigation() {
 
             {/* Order Button */}
             <Link
-              href="https://delicious-indian-kitchen.sumupstore.com/produkte"
+              href="https://deliciousindiankitchen.online-karte.com/"
               target="_blank"
+              rel="noopener noreferrer"
               className="px-2 py-1.5 rounded-full bg-gold text-black font-bold text-[8px] uppercase tracking-wider shadow-md whitespace-nowrap"
             >
               {nav.order_online}
@@ -148,8 +149,9 @@ export function Navigation() {
 
               {/* Order Online - Pulsing/Creative */}
               <Link
-                href="https://delicious-indian-kitchen.sumupstore.com/produkte"
+                href="https://deliciousindiankitchen.online-karte.com/"
                 target="_blank"
+                rel="noopener noreferrer"
                 className="relative px-6 py-2 rounded-full bg-gradient-to-r from-gold via-yellow-400 to-gold text-black font-bold text-sm tracking-wide shadow-lg hover:shadow-gold/20 hover:scale-105 transition-all duration-300"
               >
                 {nav.order_online}
